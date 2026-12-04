@@ -1,0 +1,7 @@
+{
+  "protocol": "v2 common evaluation set; NSE in normalised units",
+  "budget": 30,
+  "seed": 42,
+  "n_heldout_sample": 500,
+  "heldout_sample_seed": 42
+}

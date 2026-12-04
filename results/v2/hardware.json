@@ -1,0 +1,11 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "cpu": "AMD Ryzen 7 7445HS w/ Radeon 740M Graphics",
+  "cpu_physical_cores": 6,
+  "cpu_logical_cores": 12,
+  "ram_GB": 31.3,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

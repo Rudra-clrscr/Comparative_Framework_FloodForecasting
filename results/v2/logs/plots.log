@@ -1,0 +1,9 @@
+
+### 2026-12-04 23:17:35 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.plots_v2
+F:\METHOD2\flood_forecast\src\v2\plots_v2.py:94: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(data, vert=False, widths=0.6, patch_artist=True, showfliers=False,
+F:\METHOD2\flood_forecast\src\v2\plots_v2.py:94: MatplotlibDeprecationWarning: vert: bool was deprecated in Matplotlib 3.11 and will be removed in 3.13. Use orientation: {'vertical', 'horizontal'} instead.
+  bp = ax.boxplot(data, vert=False, widths=0.6, patch_artist=True, showfliers=False,
+plots -> F:\METHOD2\flood_forecast\results\v2\plots\N30_heldout
+plots -> F:\METHOD2\flood_forecast\results\v2\plots\N30_train
+### exit 0 after 14s

@@ -1,0 +1,44 @@
+
+### 2026-12-04 22:21:35 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.efficiency --budget 30
+me_lstm_ar [rep 2]: cpu1 22.947 ms, cpuB 560.01 ms
+lstm_forcing [rep 1]: cpu1 21.848 ms, cpuB 545.15 ms
+xgb_forcing [rep 1]: cpu1 0.275 ms, cpuB 1.09 ms
+lstm_ar [rep 1]: cpu1 21.250 ms, cpuB 543.55 ms
+lstm_ar [rep 0]: cpu1 20.663 ms, cpuB 548.17 ms
+gru_ar [rep 1]: cpu1 42.871 ms, cpuB 629.08 ms
+rf_ar [rep 2]: cpu1 7.012 ms, cpuB 8.50 ms
+gru_ar [rep 0]: cpu1 40.804 ms, cpuB 618.86 ms
+lstm_ar [rep 2]: cpu1 20.018 ms, cpuB 542.14 ms
+xgb_ar [rep 1]: cpu1 0.258 ms, cpuB 1.09 ms
+me_lstm_forcing [rep 1]: cpu1 20.798 ms, cpuB 560.56 ms
+me_lstm_forcing [rep 2]: cpu1 20.714 ms, cpuB 554.63 ms
+xgb_ar [rep 0]: cpu1 0.184 ms, cpuB 0.60 ms
+xgb_forcing [rep 0]: cpu1 0.193 ms, cpuB 0.76 ms
+me_lstm_forcing [rep 0]: cpu1 19.589 ms, cpuB 558.12 ms
+rf_ar [rep 0]: cpu1 3.282 ms, cpuB 8.74 ms
+rf_forcing [rep 0]: cpu1 7.149 ms, cpuB 8.33 ms
+lstm_forcing [rep 0]: cpu1 20.648 ms, cpuB 546.41 ms
+lstm_forcing [rep 2]: cpu1 22.354 ms, cpuB 542.21 ms
+gru_ar [rep 2]: cpu1 43.323 ms, cpuB 616.41 ms
+gru_forcing [rep 0]: cpu1 41.318 ms, cpuB 621.15 ms
+xgb_ar [rep 2]: cpu1 0.178 ms, cpuB 0.60 ms
+gru_forcing [rep 2]: cpu1 39.748 ms, cpuB 615.14 ms
+me_lstm_ar [rep 1]: cpu1 20.782 ms, cpuB 562.21 ms
+rf_forcing [rep 2]: cpu1 3.255 ms, cpuB 8.38 ms
+rf_ar [rep 1]: cpu1 3.201 ms, cpuB 8.09 ms
+me_lstm_ar [rep 0]: cpu1 20.837 ms, cpuB 561.67 ms
+rf_forcing [rep 1]: cpu1 3.319 ms, cpuB 8.41 ms
+gru_forcing [rep 1]: cpu1 41.656 ms, cpuB 612.69 ms
+xgb_forcing [rep 2]: cpu1 0.276 ms, cpuB 1.10 ms
+        variant  family  budget  seed  model_file_MB  train_time_s train_device   latency_basin  batch_size  n_warmup  n_reps  cpu_threads  runtime_init_MB  model_load_MB  latency_cpu_single_ms  latency_cpu_single_p90_ms  latency_cpu_batch_ms  latency_cpu_batch_p90_ms  peak_process_MB  latency_gpu_single_ms  latency_gpu_single_p90_ms  latency_gpu_batch_ms  latency_gpu_batch_p90_ms  latency_cpu_single_min_ms  latency_cpu_single_max_ms  latency_cpu_batch_min_ms  latency_cpu_batch_max_ms  latency_gpu_single_min_ms  latency_gpu_single_max_ms  latency_gpu_batch_min_ms  latency_gpu_batch_max_ms  n_processes
+         gru_ar     gru      30    42       2.318207    661.096726         cuda camels_01013500          64         5     100            1        26.988281       0.058594               42.87125                   48.10030             618.85510                 634.34409       167.171875               23.55625                   25.14191              23.50375                  24.91426                   40.80350                   43.32340                 616.40775                 629.07895                   23.41985                   23.61760                  23.15670                  23.53915            3
+    gru_forcing     gru      30    42       2.312390    321.061933         cuda camels_01013500          64         5     100            1        26.964844       0.046875               41.31755                   44.18730             615.14105                 633.68095       167.093750               23.94305                   25.89259              23.77935                  26.06094                   39.74765                   41.65605                 612.69045                 621.14725                   23.35480                   24.20395                  23.50360                  23.96870            3
+        lstm_ar    lstm      30    42       3.089700   1486.124761         cuda camels_01013500          64         5     100            1        32.546875       0.007812               20.66255                   22.28064             543.55275                 551.40420       125.343750               23.62390                   24.92981              23.48785                  25.23916                   20.01770                   21.24965                 542.13965                 548.16950                   23.36135                   23.79210                  23.42560                  23.85045            3
+   lstm_forcing    lstm      30    42       3.081930    979.896855         cuda camels_01013500          64         5     100            1        32.085938       0.062500               21.84835                   23.57148             545.15360                 552.94749       123.914062               23.73405                   25.95310              23.95310                  26.29804                   20.64790                   22.35415                 542.21165                 546.41460                   23.22785                   23.79445                  23.58260                  24.40115            3
+     me_lstm_ar me_lstm      30    42       3.181414   1491.127608         cuda camels_01013500          64         5     100            1        32.781250       0.003906               20.83680                   22.28255             561.66925                 571.63293       128.773438               23.90600                   25.49686              24.30825                  27.11031                   20.78160                   22.94665                 560.00595                 562.20815                   23.61950                   24.22860                  24.23245                  24.36880            3
+me_lstm_forcing me_lstm      30    42       3.173715    505.011891         cuda camels_01013500          64         5     100            1        32.972656       0.000000               20.71445                   22.34994             558.11935                 565.16950       128.781250               24.13875                   26.14118              24.07260                  25.89229                   19.58855                   20.79830                 554.62835                 560.55710                   23.81990                   24.29630                  23.58460                  24.09685            3
+          rf_ar      rf      30    42      37.572968     64.256267          NaN camels_01013500          64         5     100            1        38.679688      43.769531                3.28165                    3.42978               8.49645                   9.62076        69.074219                    NaN                        NaN                   NaN                       NaN                    3.20140                    7.01155                   8.08615                   8.74420                        NaN                        NaN                       NaN                       NaN            3
+     rf_forcing      rf      30    42      42.939591     66.348267          NaN camels_01013500          64         5     100            1        48.214844      50.023438                3.31945                    4.08260               8.37680                   9.04022        80.132812                    NaN                        NaN                   NaN                       NaN                    3.25500                    7.14885                   8.33395                   8.41370                        NaN                        NaN                       NaN                       NaN            3
+         xgb_ar     xgb      30    42       1.314132      3.243881         cuda camels_01013500          64         5     100            1       106.597656       1.761719                0.18380                    0.23756               0.60065                   0.64836       109.703125                    NaN                        NaN                   NaN                       NaN                    0.17785                    0.25775                   0.59945                   1.09270                        NaN                        NaN                       NaN                       NaN            3
+    xgb_forcing     xgb      30    42       1.805242      4.480373         cuda camels_01013500          64         5     100            1       110.601562       1.566406                0.27450                    0.31488               1.09145                   1.13534       113.886719                    NaN                        NaN                   NaN                       NaN                    0.19285                    0.27570                   0.75655                   1.09685                        NaN                        NaN                       NaN                       NaN            3
+### exit 0 after 1403s

@@ -1,0 +1,75 @@
+
+### 2026-12-04 22:44:59 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe scripts/diagnose_dl.py v1
+  100/530
+  200/530
+  300/530
+  400/530
+  500/530
+v1 validation metric recomputed (pooled NSE over the 30 training basins): {'gru': 0.5547332410320013, 'lstm': 0.5604781106519074, 'me_lstm': 0.5617149108039303}
+         group   model  n_basins  nse_test_median  nse_test_precip_permuted_median  nse_drop_precip_permuted_median  pred_std_ratio_median  frac_basins_pred_var_below_10pct  skill_vs_clim_median  frac_basins_worse_than_clim  nse_clim_median  nse_val_median_same_function_same_basins
+  train_basins     gru        30         0.587757                        -0.003743                         0.479819               0.711718                          0.066667              0.507868                     0.033333         0.086310                                  0.579686
+  train_basins    lstm        30         0.582211                         0.024002                         0.468653               0.698573                          0.066667              0.524275                     0.000000         0.086310                                  0.572653
+  train_basins me_lstm        30         0.572809                         0.002289                         0.458072               0.696676                          0.066667              0.513560                     0.000000         0.086310                                  0.576193
+heldout_sample     gru       500         0.352216                        -0.028738                         0.347145               0.776088                          0.042000              0.287785                     0.202000         0.063152                                  0.352852
+heldout_sample    lstm       500         0.343623                        -0.041248                         0.355373               0.734712                          0.036000              0.270025                     0.200000         0.063152                                  0.327563
+heldout_sample me_lstm       500         0.356118                        -0.034564                         0.350620               0.740086                          0.028000              0.276728                     0.198000         0.063152                                  0.348414
+         group         pair  corr_of_per_basin_nse  median_corr_of_predictions  median_abs_nse_diff
+  train_basins     gru~lstm               0.987957                    0.967274             0.019660
+  train_basins  gru~me_lstm               0.987012                    0.966938             0.021927
+  train_basins lstm~me_lstm               0.995634                    0.980057             0.013005
+heldout_sample     gru~lstm               0.861233                    0.946508             0.047423
+heldout_sample  gru~me_lstm               0.987200                    0.944404             0.051697
+heldout_sample lstm~me_lstm               0.783459                    0.958747             0.039705
+### exit 0 after 636s
+
+### 2026-12-04 22:55:35 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe scripts/diagnose_dl.py v2 --budget 30
+  100/530
+  200/530
+  300/530
+  400/530
+  500/530
+         group           model  n_basins  nse_test_median  nse_test_precip_permuted_median  nse_drop_precip_permuted_median  pred_std_ratio_median  frac_basins_pred_var_below_10pct  skill_vs_clim_median  frac_basins_worse_than_clim  nse_clim_median  nse_val_median_same_function_same_basins
+  train_basins     gru_forcing        30         0.506139                        -0.013212                         0.386755               0.715062                          0.100000              0.526346                        0.000         0.010901                                  0.596682
+  train_basins    lstm_forcing        30         0.534616                        -0.022749                         0.376393               0.786390                          0.100000              0.535484                        0.000         0.010901                                  0.622937
+  train_basins me_lstm_forcing        30         0.527773                        -0.026526                         0.390880               0.749871                          0.100000              0.556956                        0.000         0.010901                                  0.603820
+  train_basins          gru_ar        30         0.806720                         0.561984                         0.169598               0.890246                          0.033333              0.793552                        0.000         0.010901                                  0.814088
+  train_basins         lstm_ar        30         0.776499                         0.562839                         0.071041               0.937395                          0.033333              0.783726                        0.000         0.010901                                  0.828546
+  train_basins      me_lstm_ar        30         0.777212                         0.604196                         0.128036               0.961375                          0.033333              0.774879                        0.000         0.010901                                  0.823155
+heldout_sample     gru_forcing       500         0.371232                        -0.043775                         0.358760               0.722652                          0.066000              0.301168                        0.174         0.064680                                  0.373911
+heldout_sample    lstm_forcing       500         0.321991                        -0.076726                         0.331869               0.731565                          0.090000              0.238343                        0.208         0.064680                                  0.333763
+heldout_sample me_lstm_forcing       500         0.353130                        -0.047845                         0.374407               0.738663                          0.074000              0.289463                        0.194         0.064680                                  0.363449
+heldout_sample          gru_ar       500         0.747809                         0.545662                         0.154247               0.869182                          0.006000              0.738594                        0.002         0.064680                                  0.763464
+heldout_sample         lstm_ar       500         0.696376                         0.526176                         0.087598               0.887173                          0.006000              0.679498                        0.022         0.064680                                  0.701810
+heldout_sample      me_lstm_ar       500         0.737815                         0.597128                         0.080842               0.892285                          0.002000              0.723292                        0.020         0.064680                                  0.741936
+         group                         pair  corr_of_per_basin_nse  median_corr_of_predictions  median_abs_nse_diff
+  train_basins     gru_forcing~lstm_forcing               0.934390                    0.927639             0.036732
+  train_basins  gru_forcing~me_lstm_forcing               0.937798                    0.954034             0.024572
+  train_basins           gru_forcing~gru_ar               0.782747                    0.874136             0.164827
+  train_basins          gru_forcing~lstm_ar               0.704380                    0.798332             0.151684
+  train_basins       gru_forcing~me_lstm_ar               0.699152                    0.816125             0.159609
+  train_basins lstm_forcing~me_lstm_forcing               0.933258                    0.920424             0.033949
+  train_basins          lstm_forcing~gru_ar               0.704363                    0.865572             0.182731
+  train_basins         lstm_forcing~lstm_ar               0.598266                    0.842318             0.153584
+  train_basins      lstm_forcing~me_lstm_ar               0.610768                    0.831768             0.140642
+  train_basins       me_lstm_forcing~gru_ar               0.706544                    0.869688             0.142556
+  train_basins      me_lstm_forcing~lstm_ar               0.560726                    0.819418             0.143001
+  train_basins   me_lstm_forcing~me_lstm_ar               0.578699                    0.822678             0.144131
+  train_basins               gru_ar~lstm_ar               0.895253                    0.974142             0.017564
+  train_basins            gru_ar~me_lstm_ar               0.914296                    0.974386             0.020834
+  train_basins           lstm_ar~me_lstm_ar               0.945734                    0.984984             0.012363
+heldout_sample     gru_forcing~lstm_forcing               0.309095                    0.888084             0.087607
+heldout_sample  gru_forcing~me_lstm_forcing               0.386819                    0.924434             0.067974
+heldout_sample           gru_forcing~gru_ar               0.197979                    0.791392             0.326000
+heldout_sample          gru_forcing~lstm_ar               0.203132                    0.743560             0.296911
+heldout_sample       gru_forcing~me_lstm_ar               0.242405                    0.746653             0.312668
+heldout_sample lstm_forcing~me_lstm_forcing               0.947291                    0.884713             0.088174
+heldout_sample          lstm_forcing~gru_ar               0.172082                    0.754718             0.380416
+heldout_sample         lstm_forcing~lstm_ar               0.414384                    0.730583             0.317979
+heldout_sample      lstm_forcing~me_lstm_ar               0.816409                    0.724555             0.346319
+heldout_sample       me_lstm_forcing~gru_ar               0.230957                    0.786074             0.331017
+heldout_sample      me_lstm_forcing~lstm_ar               0.435492                    0.741396             0.291163
+heldout_sample   me_lstm_forcing~me_lstm_ar               0.776032                    0.742656             0.323617
+heldout_sample               gru_ar~lstm_ar               0.801529                    0.960496             0.042833
+heldout_sample            gru_ar~me_lstm_ar               0.603708                    0.968169             0.032624
+heldout_sample           lstm_ar~me_lstm_ar               0.798962                    0.970217             0.032767
+### exit 0 after 1320s

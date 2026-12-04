@@ -1,0 +1,21 @@
+basin_list: 4841
+train sets: rf 50 xgb 200 dl 30
+overlap rf&xgb 2 rf&dl 0 xgb&dl 1
+xgb train set == xgb val set: True
+union of training basins: 277 -> held-out: 4564
+ scanned 0
+ scanned 1000
+ scanned 2000
+ scanned 3000
+ scanned 4000
+tabular column-order mismatches vs first basin: 0
+train: basins with date gaps 712, total gaps 1973
+val: basins with date gaps 254, total gaps 479
+test: basins with date gaps 539, total gaps 1194
+basins with weather NaN rows in test: 0
+DL eval basin-days: 14064245  ML eval basin-days: 15685980
+basins where DL can't predict (<=365 test rows): 0
+DL first eval date (mode): 2006-10-01  ML first eval date (mode): 2005-10-31
+test rows describe: {'count': 4841.0, 'mean': 3270.0, 'std': 64.0, 'min': 2759.0, '25%': 3287.0, '50%': 3287.0, '75%': 3287.0, 'max': 3287.0}
+
+[exited with code 0]
