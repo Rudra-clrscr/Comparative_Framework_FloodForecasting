@@ -1,0 +1,59 @@
+
+### 2026-12-03 02:04:03 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.preprocess_v2
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_camels.csv: 671 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_camelsaus.csv: 222 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_camelsbr.csv: 870 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_camelscl.csv: 505 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_camelsgb.csv: 671 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_hysets.csv: 12162 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_caravan_lamah.csv: 859 basins, 10 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_camels.csv: 671 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_camelsaus.csv: 222 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_camelsbr.csv: 870 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_camelscl.csv: 505 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_camelsgb.csv: 671 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_hysets.csv: 12162 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_other_lamah.csv: 859 basins, 5 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_hydroatlas_camels.csv: 671 basins, 196 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_hydroatlas_camelsaus.csv: 222 basins, 196 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_hydroatlas_camelsbr.csv: 870 basins, 196 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_hydroatlas_camelscl.csv: 505 basins, 196 cols
+2026-12-03 02:04:11 | attributes | INFO | Loaded attributes_hydroatlas_camelsgb.csv: 671 basins, 196 cols
+2026-12-03 02:04:12 | attributes | INFO | Loaded attributes_hydroatlas_hysets.csv: 12162 basins, 196 cols
+2026-12-03 02:04:12 | attributes | INFO | Loaded attributes_hydroatlas_lamah.csv: 859 basins, 196 cols
+2026-12-03 02:04:12 | attributes | INFO | Combined attribute table: (15960, 211)
+2026-12-03 02:04:13 | preprocess | INFO | Auto-detected Caravan root: F:\METHOD2\flood_forecast\data\raw\usr\local\google\home\kratzert\Data\Caravan-csv\Caravan
+2026-12-03 02:04:13 | preprocess | INFO | Discovered 15960 basin files under F:\METHOD2\flood_forecast\data\raw\usr\local\google\home\kratzert\Data\Caravan-csv\Caravan\timeseries\csv
+  500/15960 basins, 156s
+  1000/15960 basins, 276s
+  1500/15960 basins, 445s
+  2000/15960 basins, 592s
+  2500/15960 basins, 742s
+  3000/15960 basins, 910s
+  3500/15960 basins, 1069s
+  4000/15960 basins, 1231s
+  4500/15960 basins, 1404s
+  5000/15960 basins, 1559s
+  5500/15960 basins, 1739s
+  6000/15960 basins, 1926s
+  6500/15960 basins, 2081s
+  7000/15960 basins, 2230s
+  7500/15960 basins, 2390s
+  8000/15960 basins, 2541s
+  8500/15960 basins, 2693s
+  9000/15960 basins, 2820s
+  9500/15960 basins, 2945s
+  10000/15960 basins, 3070s
+  10500/15960 basins, 3207s
+  11000/15960 basins, 3336s
+  11500/15960 basins, 3468s
+  12000/15960 basins, 3598s
+  12500/15960 basins, 3730s
+  13000/15960 basins, 3869s
+  13500/15960 basins, 3994s
+  14000/15960 basins, 4119s
+  14500/15960 basins, 4253s
+  15000/15960 basins, 4379s
+  15500/15960 basins, 4502s
+Kept 4841 / 15960 basins (0 without static attributes) in 4599s
+### exit 0 after 4618s

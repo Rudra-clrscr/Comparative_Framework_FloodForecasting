@@ -1,0 +1,4 @@
+selection: held-out basins at the 10th/50th/90th percentile of persistence NSE
+camelsgb_71014
+lamah_13206004
+hysets_08NA006

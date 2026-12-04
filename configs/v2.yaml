@@ -1,0 +1,43 @@
+# v2 experiment settings (read with encoding utf-8-sig; see AUDIT.md N1).
+# Model hyperparameters come from configs/{rf,xgb,gru,lstm,me_lstm}.yaml;
+# only the DL training budget below overrides them.
+
+seed: 42
+dl_seeds: [42, 43, 44]
+tree_seeds: [42]
+
+budgets: [30, 200]          # equal-data budgets: number of training basins, same list for all models
+
+dl_training:
+  epochs: 50
+  patience: 5               # early stopping on median per-basin val NSE (same function as test)
+  batch_size: 512
+  eval_batch_size: 2048
+
+inputs:                     # convention: forcing <= day t, past streamflow <= day t-1
+  forcing: [total_precipitation_sum, temperature_2m_mean, temperature_2m_min, temperature_2m_max,
+            potential_evaporation_sum, snow_depth_water_equivalent_mean, surface_net_solar_radiation_mean]
+  static: true
+  tree_lags: [1, 2, 3, 7, 14, 30]
+  tree_roll_windows: [7, 14, 30]
+
+variants:                   # name: [model family, past streamflow input?]
+  rf_forcing: [rf, false]
+  rf_ar: [rf, true]
+  xgb_forcing: [xgb, false]
+  xgb_ar: [xgb, true]
+  gru_forcing: [gru, false]
+  gru_ar: [gru, true]
+  lstm_forcing: [lstm, false]
+  lstm_ar: [lstm, true]
+  me_lstm_forcing: [me_lstm, false]
+  me_lstm_ar: [me_lstm, true]   # ME-LSTM here is LSTM + static embedding (AUDIT N6): no conservation law to break
+
+gap_fill:
+  forcing_ffill_days: 3     # causal forward fill only (no interpolation -> no future values)
+  streamflow_input_ffill_days: 3
+
+metrics:
+  pbias_hf_quantile: 0.98   # of observed flow on the basin's common evaluation set
+  peak_window_days: 3
+  peak_min_distance_days: 100

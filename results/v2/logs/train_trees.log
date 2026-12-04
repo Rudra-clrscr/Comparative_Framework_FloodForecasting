@@ -1,0 +1,9 @@
+
+### 2026-12-04 01:35:34 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.train_trees --budget 30
+[forcing] features: train (216520, 100), val (54715, 100) (2s)
+rf_forcing_N30_s42: fit 66.3s {'n_estimators': 100}
+[ar] features: train (216520, 107), val (54715, 107) (1s)
+rf_ar_N30_s42: fit 64.3s {'n_estimators': 100}
+xgb_forcing_N30_s42: fit 4.5s {'n_estimators_cap': 500, 'best_iteration': 392, 'train_device': 'cuda'}
+xgb_ar_N30_s42: fit 3.2s {'n_estimators_cap': 500, 'best_iteration': 285, 'train_device': 'cuda'}
+### exit 0 after 148s

@@ -10,3 +10,22 @@ venv313/
 results/metrics/rf_model.pkl
 results/metrics/xgb_model.pkl
 results/metrics/*_best.pt
+
+# v1 frozen reference copies: keep large model binaries out of git
+results/v1/**/*.pkl
+results/v1/**/*.pt
+.pytest_cache/
+
+# v2: environment, regenerated data, model binaries, smoke runs
+.venv/
+data/processed_v2*/
+data/metadata_v2*/
+results/v2/models/
+results/v2_smoke/
+
+# v2 run caches and scratch logs
+results/v2/eval_chunks/
+results/v2/eval_chunks_stale_*/
+results/v2_smoke_console*.log
+# separate nested repository
+Research_2/

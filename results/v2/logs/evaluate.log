@@ -1,0 +1,51 @@
+
+### 2026-12-04 05:00:58 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.evaluate_v2
+Loaded 22 runs: ['gru_ar', 'gru_forcing', 'lstm_ar', 'lstm_forcing', 'me_lstm_ar', 'me_lstm_forcing', 'rf_ar', 'rf_forcing', 'xgb_ar', 'xgb_forcing']
+  200/4841 basins, 659s, eta 255 min
+  400/4841 basins, 1331s, eta 246 min
+  600/4841 basins, 2001s, eta 236 min
+  800/4841 basins, 2663s, eta 224 min
+  1000/4841 basins, 3316s, eta 212 min
+  1200/4841 basins, 3943s, eta 199 min
+  1400/4841 basins, 4558s, eta 187 min
+  1600/4841 basins, 5172s, eta 175 min
+  1800/4841 basins, 5789s, eta 163 min
+  2000/4841 basins, 6408s, eta 152 min
+  2200/4841 basins, 7029s, eta 141 min
+  2400/4841 basins, 7648s, eta 130 min
+
+### 2026-12-04 20:14:30 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.evaluate_v2
+Loaded 22 runs: ['gru_ar', 'gru_forcing', 'lstm_ar', 'lstm_forcing', 'me_lstm_ar', 'me_lstm_forcing', 'rf_ar', 'rf_forcing', 'xgb_ar', 'xgb_forcing']
+Resuming: 0 basins already scored, 4841 to go
+  100/4841 basins (100 this session), 466s, eta 368 min
+
+### 2026-12-04 20:28:53 F:\METHOD2\flood_forecast\.venv\Scripts\python.exe -m src.v2.evaluate_v2 --n_heldout 1000
+Loaded 22 runs: ['gru_ar', 'gru_forcing', 'lstm_ar', 'lstm_forcing', 'me_lstm_ar', 'me_lstm_forcing', 'rf_ar', 'rf_forcing', 'xgb_ar', 'xgb_forcing']
+Evaluation sample: all training basins + 1000 held-out basins (numpy default_rng(42) permutation) = 1030 basins
+Resuming: 100 basins already scored, 1012 to go
+  200/1030 basins (100 this session), 465s, eta 71 min
+  300/1030 basins (200 this session), 1794s, eta 121 min
+  400/1030 basins (300 this session), 2401s, eta 95 min
+  500/1030 basins (400 this session), 3010s, eta 77 min
+  600/1030 basins (500 this session), 3615s, eta 62 min
+  700/1030 basins (600 this session), 4222s, eta 48 min
+  800/1030 basins (700 this session), 4829s, eta 36 min
+  900/1030 basins (800 this session), 5430s, eta 24 min
+  1000/1030 basins (900 this session), 6031s, eta 13 min
+  1100/1030 basins (1000 this session), 6652s, eta 1 min
+  1112/1030 basins (1012 this session), 6725s, eta 0 min
+Scored 1030 basins x 24 runs (6725s this session)
+ budget         variant  n_seeds  n_basins  NSE_median  NSE_median_sd_across_seeds  KGE_median  PBIAS_HF_median  MPTE_median
+     30     persistence        1    1000.0    0.681519                         NaN    0.839792       -15.139025     1.000000
+     30     climatology        1    1000.0    0.071720                         NaN    0.081532       -79.285439     1.700000
+     30     gru_forcing        3    1000.0    0.393996                    0.007706    0.462884       -48.727912     0.827540
+     30    lstm_forcing        3    1000.0    0.337904                    0.010050    0.440239       -48.934396     0.853480
+     30 me_lstm_forcing        3    1000.0    0.371943                    0.004191    0.443900       -50.869542     0.830094
+     30      rf_forcing        1    1000.0    0.389645                         NaN    0.386563       -58.326036     0.789474
+     30     xgb_forcing        1    1000.0    0.401643                         NaN    0.447849       -50.950412     0.785714
+     30          gru_ar        3    1000.0    0.775000                    0.004255    0.794430       -24.408329     0.823392
+     30         lstm_ar        3    1000.0    0.758563                    0.032194    0.795407       -22.973552     0.856687
+     30      me_lstm_ar        3    1000.0    0.761697                    0.008999    0.798022       -22.189550     0.846825
+     30           rf_ar        1    1000.0    0.771571                         NaN    0.763767       -29.960699     0.950000
+     30          xgb_ar        1    1000.0    0.760397                         NaN    0.784246       -26.086781     0.857143
+### exit 0 after 6762s

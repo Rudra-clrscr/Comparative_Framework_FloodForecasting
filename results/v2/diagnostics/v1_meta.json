@@ -1,0 +1,16 @@
+{
+  "protocol": "v1 row-based windows; NSE in normalised units",
+  "n_train": 30,
+  "n_heldout_sample": 500,
+  "heldout_sample_seed": 42,
+  "v1_pooled_val_nse_recomputed": {
+    "gru": 0.5547332410320013,
+    "lstm": 0.5604781106519074,
+    "me_lstm": 0.5617149108039303
+  },
+  "v1_history_best_val_nse": {
+    "gru": 0.5547,
+    "lstm": 0.5605,
+    "me_lstm": 0.5617
+  }
+}
